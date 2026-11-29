@@ -1312,3 +1312,12 @@ const findDuplicates = (arr) => {
 console.log(findDuplicates([1, 2, 3, 2, 4, 3, 2]));  // ["2", "3"]
 console.log(findDuplicates(["a", "b", "a"]));        // ["a"]
 console.log(findDuplicates([1, 2, 3])); // []
+
+// Q93: check if the length of a string is even
+const isEvenLength = (str) => {
+    return str.length % 2 === 0;
+}
+
+console.log(isEvenLength("abcd"));  // true
+console.log(isEvenLength("abc"));   // false
+console.log(isEvenLength(""));      // true
