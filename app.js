@@ -1338,3 +1338,12 @@ function countPositive(arr) {
 console.log(countPositive([1, -2, 3, 0, 5])); // 3
 console.log(countPositive([-1, -2]));          // 0
 console.log(countPositive([]));                 // 0
+
+// Q95: get the last element of an array
+const getLastElement = (arr) => {
+    return arr[arr.length - 1];
+}
+
+console.log(getLastElement([1, 2, 3]));   // 3
+console.log(getLastElement(["a", "b"]));  // b
+console.log(getLastElement([]));          // undefined
