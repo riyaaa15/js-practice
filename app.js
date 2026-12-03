@@ -1347,3 +1347,12 @@ const getLastElement = (arr) => {
 console.log(getLastElement([1, 2, 3]));   // 3
 console.log(getLastElement(["a", "b"]));  // b
 console.log(getLastElement([]));          // undefined
+
+
+const getFirstAndLast = (arr) => {
+    return [arr[0], arr[arr.length - 1]];
+}
+
+console.log(getFirstAndLast([1, 2, 3, 4]));  
+console.log(getFirstAndLast(["a", "b"]));    
+console.log(getFirstAndLast([7]));           
