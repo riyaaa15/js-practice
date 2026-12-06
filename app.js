@@ -1356,3 +1356,15 @@ const getFirstAndLast = (arr) => {
 console.log(getFirstAndLast([1, 2, 3, 4]));  // [1, 4]
 console.log(getFirstAndLast(["a", "b"]));    // ["a", "b"]
 console.log(getFirstAndLast([7]));           // [7, 7]
+
+// Q97: double every number in an array
+const doubleArray = (arr) => {
+  let result = [];
+
+  for(let i = 0; i < arr.length; i++) {
+     result.push(arr[i] * 2);
+  }
+  return result;
+}
+
+console.log(doubleArray([1, 2, 3]));
