@@ -1367,7 +1367,7 @@ const doubleArray = (arr) => {
   return result;
 };
 
-console.log(doubleArray([1, 2, 3]));
+console.log(doubleArray([1, 2, 3])); // [2, 4, 6]
 
 //Q98: filter words longer than n from an array
 const filterLongWords = (arr, n) => {
@@ -1382,5 +1382,5 @@ const filterLongWords = (arr, n) => {
   return newArr;
 };
 
-console.log(filterLongWords(["cat", "elephant", "coding"], 3));
-console.log(filterLongWords(["a", "bb"], 5));
+console.log(filterLongWords(["cat", "elephant", "coding"], 3)); // ["elephant", "coding"]
+console.log(filterLongWords(["a", "bb"], 5));  // []
