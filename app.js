@@ -1309,62 +1309,78 @@ const findDuplicates = (arr) => {
   return result;
 };
 
-console.log(findDuplicates([1, 2, 3, 2, 4, 3, 2]));  // ["2", "3"]
-console.log(findDuplicates(["a", "b", "a"]));        // ["a"]
+console.log(findDuplicates([1, 2, 3, 2, 4, 3, 2])); // ["2", "3"]
+console.log(findDuplicates(["a", "b", "a"])); // ["a"]
 console.log(findDuplicates([1, 2, 3])); // []
 
 // Q93: check if the length of a string is even
 const isEvenLength = (str) => {
-    return str.length % 2 === 0;
-}
+  return str.length % 2 === 0;
+};
 
-console.log(isEvenLength("abcd"));  // true
-console.log(isEvenLength("abc"));   // false
-console.log(isEvenLength(""));      // true
+console.log(isEvenLength("abcd")); // true
+console.log(isEvenLength("abc")); // false
+console.log(isEvenLength("")); // true
 
 // Q94: Count positive numbers in an array
 function countPositive(arr) {
-    let count = 0;
+  let count = 0;
 
-    for (let i = 0; i < arr.length; i++) {
-        if (arr[i] > 0) {
-            count++;
-        }
+  for (let i = 0; i < arr.length; i++) {
+    if (arr[i] > 0) {
+      count++;
     }
+  }
 
-    return count;
+  return count;
 }
 
 console.log(countPositive([1, -2, 3, 0, 5])); // 3
-console.log(countPositive([-1, -2]));          // 0
-console.log(countPositive([]));                 // 0
+console.log(countPositive([-1, -2])); // 0
+console.log(countPositive([])); // 0
 
 // Q95: get the last element of an array
 const getLastElement = (arr) => {
-    return arr[arr.length - 1];
-}
+  return arr[arr.length - 1];
+};
 
-console.log(getLastElement([1, 2, 3]));   // 3
-console.log(getLastElement(["a", "b"]));  // b
-console.log(getLastElement([]));          // undefined
+console.log(getLastElement([1, 2, 3])); // 3
+console.log(getLastElement(["a", "b"])); // b
+console.log(getLastElement([])); // undefined
 
 // Q96: get the first and last element of an array
 const getFirstAndLast = (arr) => {
-    return [arr[0], arr[arr.length - 1]];
-}
+  return [arr[0], arr[arr.length - 1]];
+};
 
-console.log(getFirstAndLast([1, 2, 3, 4]));  // [1, 4]
-console.log(getFirstAndLast(["a", "b"]));    // ["a", "b"]
-console.log(getFirstAndLast([7]));           // [7, 7]
+console.log(getFirstAndLast([1, 2, 3, 4])); // [1, 4]
+console.log(getFirstAndLast(["a", "b"])); // ["a", "b"]
+console.log(getFirstAndLast([7])); // [7, 7]
 
 // Q97: double every number in an array
 const doubleArray = (arr) => {
   let result = [];
 
-  for(let i = 0; i < arr.length; i++) {
-     result.push(arr[i] * 2);
+  for (let i = 0; i < arr.length; i++) {
+    result.push(arr[i] * 2);
   }
   return result;
-}
+};
 
 console.log(doubleArray([1, 2, 3]));
+
+//Q98: filter words longer than n from an array
+const filterLongWords = (arr, n) => {
+  let newArr = [];
+
+  for (let i = 0; i < arr.length; i++) {
+    if (arr[i].length > n) {
+      newArr.push(arr[i]);
+    }
+  }
+
+  return newArr;
+};
+
+console.log(filterLongWords(["cat", "elephant", "coding"], 3));
+console.log(filterLongWords(["a", "bb"], 5));
