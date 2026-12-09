@@ -1383,4 +1383,18 @@ const filterLongWords = (arr, n) => {
 };
 
 console.log(filterLongWords(["cat", "elephant", "coding"], 3)); // ["elephant", "coding"]
-console.log(filterLongWords(["a", "bb"], 5));  // []
+console.log(filterLongWords(["a", "bb"], 5)); // []
+
+//Q99:
+const getAverage = (arr) => {
+  let sum = 0;
+  let avg = 0;
+
+  for (let i = 0; i < arr.length; i++) {
+    sum += arr[i];
+    avg = sum / arr.length;
+  }
+  return avg;
+};
+
+console.log(getAverage([2, 4, 6])); //4
