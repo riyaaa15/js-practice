@@ -1398,3 +1398,24 @@ const getAverage = (arr) => {
 };
 
 console.log(getAverage([2, 4, 6])); //4
+
+//Q100: find the minimum and maximum number in an array
+const getMinMax = (arr) => {
+  let min = arr[0];
+  let max = arr[0];
+
+  for(let i = 0; i < arr.length; i++) {
+    if (arr[i] < min) {
+      min = arr[i];
+    }
+    if (arr[i] > max) {
+      max = arr[i];
+    }
+  }
+
+  return { min, max };
+}
+
+console.log(getMinMax([3, 7, 2, 9, 4]));  // { min: 2, max: 9 }
+console.log(getMinMax([5]));       // { min: 5, max: 5 }
+console.log(getMinMax([-1, -5, -3]));   // { min: -5, max: -1 }
